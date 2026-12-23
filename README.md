@@ -31,7 +31,7 @@ The files are not stored in this repo because of their size. Download them from 
 - **Hiring skews senior.** Only 2.7% of titles signal a junior or entry-level role, and about half are Senior or above.
 - **Python (38.9%) and SQL (37.0%) are the most requested skills.** Spark and AWS point to engineering roles, and data visualisation points to analyst roles.
 
-![Role families](figures/01_role_families.png)
+![Role families](job postings.png)
 ![Geography](figures/02_geography.png)
 ![Seniority by role](figures/03_seniority_by_role.png)
 
