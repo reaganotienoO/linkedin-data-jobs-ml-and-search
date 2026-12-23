@@ -1,4 +1,4 @@
-# Data Science Job Postings Analysis
+# LinkedIn Data Jobs: Analysis, Role Classification and Semantic Search
 
 An end-to-end analysis of **12,217 LinkedIn data science job postings** (Kaggle, January 2024): cleaning and validating the data, exploring the job market, classifying roles with machine learning, and building a semantic search engine over the job descriptions.
 
