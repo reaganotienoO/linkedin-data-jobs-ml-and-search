@@ -1,0 +1,7 @@
+data/*.csv
+data/*.zip
+data/processed/
+*.npy
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
